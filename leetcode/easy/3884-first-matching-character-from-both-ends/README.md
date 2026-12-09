@@ -60,9 +60,9 @@ Therefore, no valid index exists, so the answer is -1.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 31.93%)  
-**Memory:** 8.7 MB (beats 96.59%)  
-**Submitted:** 2026-12-06T17:14:50.392Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 8.7 MB (beats 84.60%)  
+**Submitted:** 2026-12-09T18:26:07.073Z  
 
 ```cpp
 class Solution {
