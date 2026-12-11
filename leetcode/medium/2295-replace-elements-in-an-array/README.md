@@ -59,9 +59,9 @@ We return the array [2,1].
 ## Solution
 
 **Language:** C++  
-**Runtime:** 180 ms (beats 16.35%)  
-**Memory:** 146.1 MB (beats 9.30%)  
-**Submitted:** 2026-12-10T16:18:29.194Z  
+**Runtime:** 165 ms (beats 23.82%)  
+**Memory:** 146 MB (beats 10.66%)  
+**Submitted:** 2026-12-11T16:44:42.175Z  
 
 ```cpp
 
