@@ -79,9 +79,9 @@ After Step 2, `nums = updated = [-1, -1, 2, 2]`. Since `k = 2`, we return `[-1, 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 20 ms (beats 35.61%)  
-**Memory:** 41.8 MB (beats 54.76%)  
-**Submitted:** 2026-12-17T13:29:55.997Z  
+**Runtime:** 17 ms (beats 50.74%)  
+**Memory:** 42.1 MB (beats 17.20%)  
+**Submitted:** 2026-12-18T19:02:21.869Z  
 
 ```cpp
 
