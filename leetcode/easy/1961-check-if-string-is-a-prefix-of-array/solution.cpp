@@ -11,9 +11,6 @@ public:
                 return true;
             }
 
-            if (temp.size() > s.size()) {
-                return false;
-            }
         }
 
         return false;
