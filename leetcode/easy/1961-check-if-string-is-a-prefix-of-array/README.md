@@ -46,8 +46,8 @@ It is impossible to make s using a prefix of arr.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 16.7 MB (beats 58.71%)  
-**Submitted:** 2026-12-19T16:39:04.960Z  
+**Memory:** 17 MB (beats 18.14%)  
+**Submitted:** 2026-12-19T16:39:37.753Z  
 
 ```cpp
 
@@ -63,9 +63,6 @@ public:
                 return true;
             }
 
-            if (temp.size() > s.size()) {
-                return false;
-            }
         }
 
         return false;
