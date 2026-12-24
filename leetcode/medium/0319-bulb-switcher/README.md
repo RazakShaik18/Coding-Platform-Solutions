@@ -8,10 +8,12 @@ There are `n` bulbs that are initially off. You first turn on all the bulbs, the
 
 On the third round, you toggle every third bulb (turning on if it's off or turning off if it's on). For the `ith` round, you toggle every `i` bulb. For the `nth` round, you only toggle the last bulb.
 
-Return  *the number of bulbs that are on after `n` rounds*.
+Return *the number of bulbs that are on after `n` rounds*.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -44,14 +46,14 @@ Output: 1
 
  **Constraints:** 
 
-- 0 <= n <= 109
+- `0 <= n <= 109`
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 7.7 MB (beats 69.34%)  
-**Submitted:** 2026-10-17T16:53:12.312Z  
+**Memory:** 7.9 MB (beats 8.08%)  
+**Submitted:** 2026-12-24T16:11:59.088Z  
 
 ```cpp
 class Solution {
