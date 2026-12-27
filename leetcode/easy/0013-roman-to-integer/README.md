@@ -69,9 +69,9 @@ Explanation: M = 1000, CM = 900, XC = 90 and IV = 4.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 11 ms (beats 40.92%)  
-**Memory:** 12.1 MB (beats 57.71%)  
-**Submitted:** 2026-12-27T08:10:44.035Z  
+**Runtime:** 10 ms (beats 47.44%)  
+**Memory:** 12.2 MB (beats 56.28%)  
+**Submitted:** 2026-12-27T08:11:57.839Z  
 
 ```cpp
 
@@ -91,13 +91,13 @@ public:
         int sum = 0;
 
         for (int i = 0; i < s.length(); i++) {
-            int current = mp[s[i]];
+            int curr = mp[s[i]];
 
-            if (i + 1 < s.length() && current < mp[s[i + 1]]) {
-                sum -= current;
+            if (i + 1 < s.length() && curr < mp[s[i + 1]]) {
+                sum -= curr;
             }
             else {
-                sum += current;
+                sum += curr;
             }
         }
 
