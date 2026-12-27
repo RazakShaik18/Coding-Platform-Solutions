@@ -15,13 +15,13 @@ public:
         int sum = 0;
 
         for (int i = 0; i < s.length(); i++) {
-            int current = mp[s[i]];
+            int curr = mp[s[i]];
 
-            if (i + 1 < s.length() && current < mp[s[i + 1]]) {
-                sum -= current;
+            if (i + 1 < s.length() && curr < mp[s[i + 1]]) {
+                sum -= curr;
             }
             else {
-                sum += current;
+                sum += curr;
             }
         }
 
